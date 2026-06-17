@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/connect.svg</file>
+        <file>icons/debug.svg</file>
+        <file>icons/disconnect.svg</file>
+        <file>icons/manual.svg</file>
+        <file>icons/overview.svg</file>
+        <file>icons/parameters.svg</file>
+        <file>icons/pio.svg</file>
+        <file>icons/refresh.svg</file>
+        <file>icons/sweep.svg</file>
+        <file>icons/teach.svg</file>
+    </qresource>
+</RCC>
